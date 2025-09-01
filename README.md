@@ -6,7 +6,7 @@ This project combines an **Waveshare TSL25911 light sensor** with an **Arduino U
 
 ## Features
 
-* **Real-time Lux Measurement:** Utilizes the TSL2591 sensor for high-sensitivity light readings.
+* **Real-time Lux Measurement:** Utilizes the TSL25911 sensor for high-sensitivity light readings.
 * **Dynamic LED Matrix Visualization:** The Arduino Uno R4 WiFi's built-in LED matrix displays an animation that changes dynamically with the measured light intensity.
 * **Configurable Settings:** The sketch includes options to easily adjust sensor gain and integration time to adapt to various lighting conditions, from extremely low light to bright environments.
 * **Detailed Serial Output:** Provides comprehensive data to the Serial Monitor, including raw sensor counts, calculated Lux values, and current sensor settings for debugging and analysis.
@@ -16,8 +16,8 @@ This project combines an **Waveshare TSL25911 light sensor** with an **Arduino U
 ## Hardware Requirements
 
 * **Microcontroller Board:** Arduino Uno R4 WiFi
-* **Light Sensor:** Adafruit TSL2591 High Dynamic Range Digital Light Sensor
-* **Connection Wires:** Jumper wires for I2C communication
+* **Light Sensor:** Waveshare TSL25911 High Dynamic Range Digital Light Sensor
+* **Connection Wires:** Jumper wires for I2C communication or Quick Connect
 
 ---
 
@@ -47,8 +47,8 @@ Connect the Adafruit TSL2591 sensor to the Arduino Uno R4 WiFi using the followi
 ## Getting Started
 
 1.  **Install Libraries:** Open the Arduino IDE, go to `Tools > Manage Libraries...`, search for each of the required libraries, and click `Install`.
-2.  **Connect Hardware:** Wire the TSL2591 sensor to your Arduino board as shown in the table above.
-3.  **Upload Sketch:** Open the `Bioluminescence_Sensor_Sketch.cpp` file in the Arduino IDE. Ensure "Arduino Uno R4 WiFi" is selected under the `Tools > Board` menu. Click the `Upload` button.
+2.  **Connect Hardware:** Wire the TSL25911 sensor to your Arduino board as shown in the table above.
+3.  **Upload Sketch:** Open the `Bioluminescence_Sensor_Sketch.ino` file in the Arduino IDE. Ensure "Arduino Uno R4 WiFi" is selected under the `Tools > Board` menu. Click the `Upload` button.
 4.  **Open Serial Monitor:** After a successful upload, open the Serial Monitor by going to `Tools > Serial Monitor`. Set the baud rate to **9600**.
 
 ---
