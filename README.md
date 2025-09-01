@@ -1,6 +1,6 @@
 # Bioluminescence-Sensor-Sketch-for-Arduino-Uno-R4-WiFi
 
-This project combines an **Adafruit TSL2591 light sensor** with an **Arduino Uno R4 WiFi** to measure light levels and visualize the intensity on the board's built-in LED matrix. It serves as an accessible, hands-on educational tool for exploring physical computing and **bioluminescence**.
+This project combines an **Waveshare TSL25911 light sensor** with an **Arduino Uno R4 WiFi** to measure light levels and visualize the intensity on the board's built-in LED matrix. It serves as an accessible, hands-on educational tool for exploring physical computing and **bioluminescence**.
 
 ---
 
