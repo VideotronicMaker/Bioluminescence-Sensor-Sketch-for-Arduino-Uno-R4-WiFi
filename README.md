@@ -33,9 +33,9 @@ This project combines an **Waveshare TSL25911 light sensor** with an **Arduino U
 
 ## Connection Instructions
 
-Connect the Adafruit TSL2591 sensor to the Arduino Uno R4 WiFi using the following I2C connections:
+Connect the Waveshare TSL25911 sensor to the Arduino Uno R4 WiFi using the following I2C connections:
 
-| **TSL2591 Pin** | **Arduino Uno R4 WiFi Pin** |
+| **TSL25911 Pin** | **Arduino Uno R4 WiFi Pin** |
 | :---: | :---: |
 | VCC | 3.3V or 5V |
 | GND | GND |
@@ -48,7 +48,7 @@ Connect the Adafruit TSL2591 sensor to the Arduino Uno R4 WiFi using the followi
 
 1.  **Install Libraries:** Open the Arduino IDE, go to `Tools > Manage Libraries...`, search for each of the required libraries, and click `Install`.
 2.  **Connect Hardware:** Wire the TSL25911 sensor to your Arduino board as shown in the table above.
-3.  **Upload Sketch:** Open the `Bioluminescence_Sensor_Sketch.ino` file in the Arduino IDE. Ensure "Arduino Uno R4 WiFi" is selected under the `Tools > Board` menu. Click the `Upload` button.
+3.  **Upload Sketch:** Open the `dino_low_med_led_matrix.ino` file in the Arduino IDE. Ensure "Arduino Uno R4 WiFi" is selected under the `Tools > Board` menu. Click the `Upload` button.
 4.  **Open Serial Monitor:** After a successful upload, open the Serial Monitor by going to `Tools > Serial Monitor`. Set the baud rate to **9600**.
 
 ---
